@@ -17,9 +17,9 @@ class SmartPhone implements Camera, VideoRecorder {
 }
 
 public class PhoneDemo {
-    public static void main(String[] args) {
-        SmartPhone phone = new SmartPhone();
-        phone.takePhoto();
-        phone.recordVideo();
+    public static void main(String args[]) {
+        SmartPhone s = new SmartPhone();
+        s.takePhoto();
+        s.recordVideo();
     }
 }

@@ -1,2 +1,2 @@
-Permanent: 18000.00 ETB
-Contract: 12000.00 ETB
+Permanent: 18000.0 ETB
+Contract: 12000.0 ETB

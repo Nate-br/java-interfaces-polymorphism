@@ -1,3 +1,3 @@
-Circle area: 28.27
-Rectangle area: 20.00
-Triangle area: 12.00
+Area is 28.274333882308138
+Area is 45.0
+Area is 40.0

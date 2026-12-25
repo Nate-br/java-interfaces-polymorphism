@@ -1,29 +1,27 @@
-import java.util.Locale;
-
 interface Payment {
     void pay(double amount);
 }
 
 class CashPayment implements Payment {
     public void pay(double amount) {
-        System.out.printf(Locale.ROOT, "Cash payment: %.2f ETB%n", amount);
+        System.out.println("Cash payment: " + amount + " ETB");
     }
 }
 
 class MobilePayment implements Payment {
     public void pay(double amount) {
-        System.out.printf(Locale.ROOT, "Mobile payment: %.2f ETB%n", amount);
+        System.out.println("Mobile payment: " + amount + " ETB");
     }
 }
 
 class CardPayment implements Payment {
     public void pay(double amount) {
-        System.out.printf(Locale.ROOT, "Card payment: %.2f ETB%n", amount);
+        System.out.println("Card payment: " + amount + " ETB");
     }
 }
 
 public class PaymentDemo {
-    public static void main(String[] args) {
+    public static void main(String args[]) {
         Payment payment = new CashPayment();
         payment.pay(250);
 

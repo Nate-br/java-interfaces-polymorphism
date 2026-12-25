@@ -1,43 +1,45 @@
-import java.util.Locale;
-
+// Base class
 abstract class Employee {
-    public abstract double calculateSalary();
+    protected double rate;
+
+    Employee(double rate) {
+        this.rate = rate;
+    }
+
+    abstract double calculateSalary();
 }
 
 class PermanentEmployee extends Employee {
-    private final double monthlySalary;
-
     PermanentEmployee(double monthlySalary) {
-        this.monthlySalary = monthlySalary;
+        super(monthlySalary);
     }
 
-    @Override
-    public double calculateSalary() {
-        return monthlySalary;
+    double calculateSalary() {
+        return rate;
     }
 }
 
 class ContractEmployee extends Employee {
-    private final double hourlyRate;
-    private final int hoursWorked;
+    private int hours;
 
-    ContractEmployee(double hourlyRate, int hoursWorked) {
-        this.hourlyRate = hourlyRate;
-        this.hoursWorked = hoursWorked;
+    ContractEmployee(double hourlyRate, int hours) {
+        super(hourlyRate);
+        this.hours = hours;
     }
 
-    @Override
-    public double calculateSalary() {
-        return hourlyRate * hoursWorked;
+    double calculateSalary() {
+        return rate * hours;
     }
 }
 
 public class EmployeeDemo {
-    public static void main(String[] args) {
-        Employee employee = new PermanentEmployee(18000);
-        System.out.printf(Locale.ROOT, "Permanent: %.2f ETB%n", employee.calculateSalary());
+    public static void main(String args[]) {
+        Employee e;
 
-        employee = new ContractEmployee(120, 100);
-        System.out.printf(Locale.ROOT, "Contract: %.2f ETB%n", employee.calculateSalary());
+        e = new PermanentEmployee(18000);
+        System.out.println("Permanent: " + e.calculateSalary() + " ETB");
+
+        e = new ContractEmployee(120, 100);
+        System.out.println("Contract: " + e.calculateSalary() + " ETB");
     }
 }
