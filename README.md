@@ -1,6 +1,6 @@
 # Interfaces and polymorphism in Java
 
-Compile all five examples with a JDK using `javac *.java`. Run each command below from the repository root. Download Assignment1.html and open it locally to read the complete answers.
+Compile all five examples with a JDK using `javac *.java`. Run each command below from the repository root. [Download the printable assignment](Assignment1.pdf).
 
 ## 6. [AnimalDemo](AnimalDemo.java)
 
