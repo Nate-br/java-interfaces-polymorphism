@@ -1,0 +1,4 @@
+Animal animal = new Dog();
+animal.makeSound();  // Dog: Woof!
+animal = new Cat();
+animal.makeSound();  // Cat: Meow!
